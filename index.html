@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seaside Haven Hotel – Official Site</title>
+  <meta name="description" content="Boutique stay with ocean views, free breakfast, and flexible check-in." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="styles.css" rel="stylesheet" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">Seaside Haven</div>
+    <nav>
+      <a href="#rooms">Rooms</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact" class="btn">Contact / Book</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Your coastal escape</h1>
+    <p>Wake up to waves, walk to the beach, and enjoy local cuisine.</p>
+    <a class="cta" href="#booking">Check Availability</a>
+  </section>
+
+  <section id="rooms" class="wrap">
+    <h2>Rooms & Suites</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://picsum.photos/seed/deluxe/640/420" alt="Deluxe Room">
+        <div class="pad">
+          <h3>Deluxe Room</h3>
+          <p>King bed • Balcony • Sea view</p>
+          <strong>₹4,999 / night</strong>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/family/640/420" alt="Family Suite">
+        <div class="pad">
+          <h3>Family Suite</h3>
+          <p>2 Queen beds • Living area</p>
+          <strong>₹7,499 / night</strong>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/cottage/640/420" alt="Garden Cottage">
+        <div class="pad">
+          <h3>Garden Cottage</h3>
+          <p>Private patio • Kitchenette</p>
+          <strong>₹6,299 / night</strong>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="amenities" class="wrap">
+    <h2>Amenities</h2>
+    <ul class="amen">
+      <li>Free breakfast</li><li>Airport pickup</li><li>Fast Wi-Fi</li>
+      <li>Pool access</li><li>24×7 front desk</li><li>On-site parking</li>
+    </ul>
+  </section>
+
+  <section id="gallery" class="wrap">
+    <h2>Gallery</h2>
+    <div class="masonry">
+      <img src="https://picsum.photos/id/1005/600/400" alt="">
+      <img src="https://picsum.photos/id/1018/600/400" alt="">
+      <img src="https://picsum.photos/id/1025/600/400" alt="">
+      <img src="https://picsum.photos/id/1036/600/400" alt="">
+    </div>
+  </section>
+
+  <section id="booking" class="wrap">
+    <h2>Quick Booking Inquiry</h2>
+    <form class="form" onsubmit="return openWhatsApp(event)">
+      <label>Check-in <input type="date" id="in" required></label>
+      <label>Check-out <input type="date" id="out" required></label>
+      <label>Guests <input type="number" id="guests" min="1" value="2" required></label>
+      <label>Room Type
+        <select id="room">
+          <option>Deluxe Room</option>
+          <option>Family Suite</option>
+          <option>Garden Cottage</option>
+        </select>
+      </label>
+      <button type="submit" class="btn">WhatsApp Us</button>
+    </form>
+    <p class="hint">Prefer calling? <a href="tel:+919999999999">+91 99999 99999</a></p>
+  </section>
+
+  <section id="contact" class="wrap">
+    <h2>Contact</h2>
+    <p>Seaside Road, Beach Town, India • <a href="mailto:stay@seasidehaven.com">stay@seasidehaven.com</a></p>
+    <iframe class="map" loading="lazy"
+      src="https://www.google.com/maps?q=Marina%20Beach%20Chennai&output=embed"></iframe>
+  </section>
+
+  <footer class="foot">© <span id="year"></span> Seaside Haven • All rights reserved</footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+:root{--bg:#0f172a;--fg:#e2e8f0;--muted:#94a3b8;--acc:#22c55e;--card:#111827}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,Segoe UI,Roboto;background:#0b1220;color:var(--fg)}
+.wrap{max-width:1100px;margin:auto;padding:56px 20px}
+.nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(11,18,32,.7);backdrop-filter:blur(10px);border-bottom:1px solid #172554}
+.nav a{color:var(--fg);margin-left:18px;text-decoration:none}
+.brand{font-weight:800;letter-spacing:.5px}
+.btn,.cta{background:var(--acc);color:#04210f;padding:10px 14px;border-radius:12px;font-weight:700}
+.hero{min-height:60vh;display:grid;place-items:center;text-align:center;background:linear-gradient(120deg,#0b1220,#07101f),url('https://picsum.photos/id/1011/1600/900') center/cover;border-bottom:1px solid #172554}
+.hero h1{font-size:40px;margin:0 0 10px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#0f172a;border:1px solid #172554;border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+.card img{width:100%;height:180px;object-fit:cover}.pad{padding:16px}
+.amen{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.masonry{columns:2;gap:10px}.masonry img{width:100%;border-radius:10px;margin:0 0 10px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;background:#0f172a;border:1px solid #172554;padding:18px;border-radius:14px}
+.form input,.form select{width:100%;padding:10px;border-radius:10px;border:1px solid #1f2a44;background:#0b1328;color:var(--fg)}
+.map{width:100%;height:300px;border:0;border-radius:12px}
+.foot{padding:20px;text-align:center;color:var(--muted);border-top:1px solid #172554}
+.hint{color:var(--muted);margin-top:8px}
